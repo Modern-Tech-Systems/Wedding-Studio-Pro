@@ -1,8 +1,5 @@
-<h1 align="center">💍 Wedding Studio Pro</h1>
-
 <p align="center">
-  <b>One shoot. Every deliverable.</b><br />
-  <sub>Retouch the frame, design the album, animate the slideshow and batch-export the whole shoot — entirely in your browser.</sub>
+  <img src="docs/banner.webp" alt="Wedding Studio Pro — One shoot. Every deliverable. The wedding post-production suite developed by Jerryx." width="100%" />
 </p>
 
 <p align="center">
@@ -18,28 +15,47 @@
   <a href="#overview"><b>Overview</b></a> ·
   <a href="#the-studio"><b>The Studio</b></a> ·
   <a href="#feature-highlights"><b>Features</b></a> ·
+  <a href="#design-previews"><b>Previews</b></a> ·
   <a href="#how-it-fits-together"><b>Architecture</b></a> ·
   <a href="#tech-stack"><b>Stack</b></a> ·
   <a href="#scope-and-boundaries"><b>Scope</b></a>
 </p>
 
-| Retouch | Design | Animate | Deliver |
-| :---: | :---: | :---: | :---: |
-| **35+** adjustments | **12** album layouts | **Ken Burns** motion | **JPEG · PNG · WebP** |
-| **22** presets | **6** editorial themes | **8** transitions | **A4 PDF** albums |
-| **20** stickers | **Auto-fill** pages | **Offline HTML** show | **ZIP** bulk archive |
+<h2 align="center">What you see is what you export.</h2>
+
+<p align="center"><sub>Live previews and final files run through the same pixel pipeline — the canvas, the print sheet, the album and the batch all match.</sub></p>
+
+<p align="center">
+  <a href="docs/screenshot-editor.png"><img src="docs/showcase-editor.webp" alt="Wedding Studio Pro Photo Editor — portrait retouching with the Realistic Clean filter, adjustment panels and live preview" width="100%" /></a>
+</p>
+
+<p align="center"><sub><b>THE PHOTO EDITOR</b> &nbsp;·&nbsp; 35 pixel controls &nbsp;·&nbsp; 22 wedding presets &nbsp;·&nbsp; Realistic skin &amp; background looks</sub></p>
 
 ---
 
 ## Overview
 
-**Wedding Studio Pro** is a four-in-one post-production suite for wedding photographers. It brings the whole workflow — the retouched frame, the printed album, the cinematic slideshow and the full-shoot batch — into one focused, dark-and-gold workspace that lives in the browser.
+**Wedding Studio Pro** is a four-in-one post-production suite for wedding photographers. It brings the whole workflow — the retouched frame, the printed album, the cinematic slideshow and the full-shoot batch — into one focused, dark, gold-and-rose workspace that lives in the browser.
 
 There is nothing to install and nobody to send your photos to. Images are decoded, edited and exported on the user's own device with Canvas; custom looks stay in local storage. No account, no backend, and no upload.
 
-The suite is built around a simple promise: **what you see on the canvas is what you get in the file.** Live previews and final exports run through the same pixel pipeline.
+| <img src="docs/icons/icon-editor.svg" width="46" alt="" /> | <img src="docs/icons/icon-album.svg" width="46" alt="" /> | <img src="docs/icons/icon-play.svg" width="46" alt="" /> | <img src="docs/icons/icon-bulk.svg" width="46" alt="" /> |
+| :---: | :---: | :---: | :---: |
+| **Retouch** every frame with real pixel math, selective colour and portrait controls. | **Design** editorial album pages in twelve layouts and six themes. | **Animate** a Ken Burns slideshow with captions, overlays and eight transitions. | **Deliver** an entire shoot as consistently edited JPEG, PNG, WebP or ZIP files. |
+
+| Retouch | Design | Animate | Deliver |
+| :---: | :---: | :---: | :---: |
+| **35** adjustments | **12** album layouts | **Ken Burns** motion | **JPEG · PNG · WebP** |
+| **22** presets | **6** editorial themes | **8** transitions | **A4 PDF** albums |
+| **20** stickers | **Auto-fill** pages | **Offline HTML** show | **ZIP** bulk archive |
 
 ## The Studio
+
+<p align="center">
+  <img src="docs/workflow.webp" alt="Wedding Studio Pro's four workspaces: Photo Editor, Album Creator, Slideshow Maker and Bulk Processor" width="100%" />
+</p>
+
+<p align="center"><sub><b>FOUR WORKSPACES</b> &nbsp;·&nbsp; From the first retouched frame to the finished album and the full-shoot archive.</sub></p>
 
 | Workspace | You bring | You leave with |
 | :--- | :--- | :--- |
@@ -50,16 +66,17 @@ The suite is built around a simple promise: **what you see on the canvas is what
 
 ## Feature Highlights
 
-### 01 · Photo Editor — a real pixel pipeline
+### <img src="docs/icons/icon-editor.svg" width="30" alt="" /> &nbsp;01 · Photo Editor — a real pixel pipeline
 
 Every control maps to actual pixel math, not a CSS filter. The editor previews and exports the same rendered result.
 
-- **35+ adjustments.** Exposure, brightness, contrast, highlights, shadows, whites, blacks, saturation, vibrance, temperature, tint, hue, sharpness, clarity, noise reduction, dehaze, blur, vignette, grain, fade, sepia and invert.
-- **Selective colour.** HSL-style red, green and blue saturation and luminance controls for precise colour work.
+- **35 pixel-level controls.** Tone (exposure, brightness, contrast, highlights, shadows, whites, blacks), colour, detail, effects, HSL, split toning and portrait controls — all in one pipeline.
+- **Selective colour.** Red, green and blue saturation and luminance adjustments for precise colour work.
 - **Split toning.** Independent shadow and highlight hue and saturation.
 - **Portrait & Background.** Skin whitening, skin smoothing and background pop, backed by selective skin-tone masking.
-- **Histogram & Auto Enhance.** A histogram readout for tonal decisions and one-click smart enhancement.
-- **22 presets across nine categories.** Basic, Classic, B&W, Romantic, Film, Cinematic, Light & Airy, Nature and Realistic — including four Realistic looks with subtly lifted skin tones and clean, colourful backgrounds.
+- **Histogram & Auto Enhance.** A live histogram readout for tonal decisions and one-click smart enhancement.
+- **22 presets across eight curated categories.** Classic, Romantic, Cinematic, Film, B&W, Light & Airy, Nature and Realistic.
+- **Realistic filters.** Realistic Clean, Realistic Glow, Realistic Fresh and Realistic Soft — subtly lifted skin tones with clean, colourful backgrounds.
 - **Custom presets.** Save any colour edit together with rotation and flips; it appears under **My Presets** in the editor and in the Bulk Processor.
 - **Text layers.** Seven fonts with size, colour, bold, italic, shadow, background and opacity controls. Drag any layer into place.
 - **Sticker layers.** Twenty wedding emoji stickers, also draggable.
@@ -68,16 +85,25 @@ Every control maps to actual pixel math, not a CSS filter. The editor previews a
 - **Editing comfort.** Before/after toggle, undo/redo, pan and zoom, and keyboard shortcuts.
 - **Passport & ID sheets.** Six sizes — India passport (35×45 mm), US passport (51×51 mm), ID card (25×35 mm), stamp (25×30 mm), visa (35×35 mm) and Aadhaar/ration (35×35 mm) — with background colour, 1–24 copies and a 300-DPI A4 print sheet.
 
-### 02 · Album Creator — layouts that feel editorial
+### <img src="docs/icons/icon-sparkles.svg" width="30" alt="" /> &nbsp;02 · Presets made for wedding colour
+
+- **Classic light.** Bright & Airy, Golden Hour and Soft Pastel for clean, luminous frames.
+- **Romantic warmth.** Romantic Rose, Peach & Cream and Deep Romance for soft skin tones and warm highlights.
+- **Cinematic drama.** Cinematic Teal, Moody Drama and Luxury Dark for a richer, editorial grade.
+- **Film & monochrome.** Vintage Film, Film Fade, Bohemian, Timeless B&W and Moody B&W for timeless grain.
+- **Airy & natural.** Ethereal White, Forest Green and Outdoor Fresh for soft outdoor light.
+- **Realistic portraits.** Four Realistic presets with selective skin-tone masking, plus manual Skin Whitening, Skin Smooth and Background Pop sliders.
+
+### <img src="docs/icons/icon-album.svg" width="30" alt="" /> &nbsp;03 · Album Creator — layouts that feel editorial
 
 - **12 layouts.** Full Bleed, Split H/V, 4-Grid, Hero Left/Right, Triptych, Magazine, Collage 6, 9-Grid, Portrait and Feature.
 - **6 themes.** Elegant White, Dark Luxury, Pastel Pink, Forest Green, Golden Luxury and Clean Minimal.
 - **Auto-fill.** Fill the current page or every page from the photo library in one click.
 - **Per-page captions.** Quick-select captions or write your own, with a choice of display fonts.
-- **Page control.** Duplicate and reorder pages, and navigate with visual thumbnails.
+- **Page control.** Add, duplicate and delete pages, and navigate the album with visual thumbnails.
 - **Print-ready export.** A4 landscape PDF with a cover page, page count and photo count.
 
-### 03 · Slideshow Maker — motion without a timeline
+### <img src="docs/icons/icon-play.svg" width="30" alt="" /> &nbsp;04 · Slideshow Maker — motion without a timeline
 
 - **Ken Burns effects.** Zoom In, Zoom Out, Pan Left and Pan Right.
 - **8 transitions.** Fade, Crossfade, Slide Left, Slide Right, Zoom In, Zoom Out, Blur and Wipe.
@@ -87,7 +113,7 @@ Every control maps to actual pixel math, not a CSS filter. The editor previews a
 - **Live playback.** Play/pause with a progress bar and loop toggle.
 - **Standalone export.** A single self-contained HTML slideshow that plays offline in any modern browser — no server or player plugin required.
 
-### 04 · Bulk Processor — the whole shoot, one pass
+### <img src="docs/icons/icon-bulk.svg" width="30" alt="" /> &nbsp;05 · Bulk Processor — the whole shoot, one pass
 
 - **100+ photos at once.** Queue an entire wedding shoot.
 - **Any look.** Apply any built-in preset, a saved custom preset, or the current Photo Editor settings (adjustments, rotation and flips).
@@ -95,9 +121,23 @@ Every control maps to actual pixel math, not a CSS filter. The editor previews a
 - **Format & quality.** JPEG, PNG or WebP output with a quality control.
 - **Naming & delivery.** Custom filename prefix, per-image preview/download/remove, and one ZIP archive for the batch.
 
-### 05 · Private by design
+### <img src="docs/icons/icon-shield.svg" width="30" alt="" /> &nbsp;06 · Private by design
 
 Everything happens **on your device**. Photos are never uploaded, there is no account, and the processing pipeline makes no server calls. The only persistent state is your own custom presets, stored in `localStorage` in the browser you used to save them.
+
+## Design Previews
+
+<p align="center">
+  <b>From the first frame to the finished album.</b><br />
+  <sub>Every workspace is part of the same studio — shown here with a live wedding shoot loaded.</sub>
+</p>
+
+| Album Creator | Slideshow Maker | Bulk Processor |
+| :---: | :---: | :---: |
+| [![Album Creator — filled Dark Luxury album pages with layout and theme controls](docs/showcase-album.webp)](docs/screenshot-album.png) | [![Slideshow Maker — cinematic preview with title card, slide strip and transition controls](docs/showcase-slideshow.webp)](docs/screenshot-slideshow.png) | [![Bulk Processor — processed photo grid with status bar, preset panel and ZIP export](docs/showcase-bulk.webp)](docs/screenshot-bulk.png) |
+| *Twelve layouts, six themes and a print-ready A4 PDF export.* | *Ken Burns motion, captions, overlays and an offline HTML export.* | *One look across the whole queue, with progress and ZIP delivery.* |
+
+<p align="center"><sub>Preview photographs are stock wedding imagery from Unsplash, used to demonstrate the editing and layout workflow.</sub></p>
 
 ## How It Fits Together
 
@@ -167,13 +207,15 @@ Wedding Studio Pro is an **image-editing and presentation suite** for wedding ph
 
 ## Repository Scope
 
-This is the **project showcase repository** for Wedding Studio Pro. It contains this README only; the runnable application and its source are maintained separately and are not included here.
+This is the **project showcase repository** for Wedding Studio Pro. It contains this README and the preview assets under [`docs/`](docs/) only; the runnable application and its source are maintained separately and are not included here.
 
 For questions or collaboration, [open an issue](https://github.com/Modern-Tech-Systems/Wedding-Studio-Pro/issues).
 
 ---
 
 <p align="center">
+  <img src="docs/wedding-mark.svg" width="54" alt="Wedding Studio Pro logo" />
+  <br /><br />
   <strong>Wedding Studio Pro</strong> — from first frame to finished album.
   <br />
   <sub>Designed and built by <a href="https://github.com/Modern-Tech-Systems">Modern Tech Systems</a> · developed by Jerryx.</sub>
